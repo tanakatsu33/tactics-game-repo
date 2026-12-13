@@ -1,0 +1,6 @@
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/tanakatsu33/tactics-game-repo/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/tanakatsu33/tactics-game-repo/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+
+**Emberwake: The Last Crossing** is an original offline canvas tactics game: lead four named heroes against the ashbound using forest cover, high ground, pinning arrows, splash magic, healing, and guard stances.
+Run `node serve.ts` with Node 22.18+ and open localhost:8080; click to select, move, and attack, or use Tab, arrows, Enter, A (ability), G (guard), and Space (end turn).
